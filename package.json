@@ -2,7 +2,7 @@
   "name": "game-vault",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://lunatic-man.github.io/Mist_WebDev_Task5 ",
+  "homepage": "https://lunatic-man.github.io/Mist_WebDev_Task5",
   "type": "module",
   "scripts": {
   "dev": "vite",
